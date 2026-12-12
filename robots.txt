@@ -1,0 +1,7 @@
+# 성우 홍승표 · 보이스 코치 공식 사이트 입구
+# 실제 홈페이지: https://imthesori-byte.github.io/-/
+
+User-agent: *
+Allow: /
+
+Sitemap: https://imthesori-byte.github.io/sitemap.xml
